@@ -43,6 +43,8 @@ dogs = np.sum(y == 1)
 # plt.pie([cats, dogs],labels=['Cats','Dogs'])
 # plt.title("Class Distribution")
 # plt.show()
+
+
 plt.hist(y_train, alpha=0.5, label='Train')
 plt.hist(y_test, alpha=0.5, label='Test')
 plt.legend()
